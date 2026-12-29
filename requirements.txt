@@ -1,5 +1,5 @@
 -i https://pypi.org/simple/
-certifi==2021.5.30
+certifi==2020.12.5
 chardet==4.0.0
 click==7.1.2
 cycler==0.10.0
@@ -22,7 +22,7 @@ requests==2.25.1
 ridge-map==0.0.2
 scikit-image==0.15.0
 scipy==1.4.1
-six==1.16.0
+six==1.15.0
 srtm.py==0.3.7
-urllib3==1.26.5
+urllib3==1.26.4
 werkzeug==1.0.1
